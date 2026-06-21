@@ -1,0 +1,7 @@
+Django==6.0.6
+graphene-django==3.2.3
+graphene==3.4.3
+django-cors-headers==4.9.0
+gunicorn==23.0.0
+whitenoise==6.8.2
+dj-database-url==2.3.0
